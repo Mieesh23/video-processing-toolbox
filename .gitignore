@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.ipynb_checkpoints/
+data/input/*
+!data/input/.gitkeep
+data/output/*
+!data/output/.gitkeep
+data/previews/*
+!data/previews/.gitkeep
+data/thumbnails/*
+!data/thumbnails/.gitkeep
+data/tmp/*
+!data/tmp/.gitkeep
+assets/styles/*
+!assets/styles/.gitkeep

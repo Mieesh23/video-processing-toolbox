@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-processing-toolbox"
+version = "0.1.0"
+description = "Modular local toolbox for video processing and neural style transfer"
+readme = "README.md"
+requires-python = ">=3.10"
